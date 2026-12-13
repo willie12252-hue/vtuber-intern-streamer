@@ -15,7 +15,8 @@ function streamOnly(): Plugin {
         rmSync(resolve(OUT, p), { recursive: true, force: true });
       }
       copyFileSync(resolve(OUT, 'stream.html'), resolve(OUT, 'index.html'));
-      writeFileSync(resolve(OUT, 'robots.txt'), 'User-agent: *\nDisallow: /\n');
+      // Link-preview crawlers (LINE and Facebook use facebookexternalhit) may read the game page for the share card; search engines stay out.
+      writeFileSync(resolve(OUT, 'robots.txt'), 'User-agent: facebookexternalhit\nAllow: /\nDisallow: /get.html\n\nUser-agent: *\nDisallow: /\n');
     },
   };
 }

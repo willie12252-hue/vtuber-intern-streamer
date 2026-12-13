@@ -250,7 +250,8 @@ button:disabled { cursor: default; }
 .vt-stats div { flex: 1; padding: 20px 6px; border-radius: 28px; background: linear-gradient(180deg, #f2f8ff, #dceaff); }
 .vt-stats b { display: block; font-size: 64px; font-weight: 900; color: #1440d0; font-variant-numeric: tabular-nums; }
 .vt-stats > div > span:not(.sf-row) { font-size: 26px; font-weight: 800; color: #4a5f9f; }
-.vt-rank { margin-bottom: 26px; }
+.vt-rank { margin-bottom: 16px; }
+.vt-expo { margin: 0 auto 18px; padding: 12px 26px; max-width: 860px; border-radius: 40px; background: linear-gradient(90deg, #fff4d6, #ffe3ef); border: 3px solid #ffd27a; font-size: 30px; font-weight: 800; color: #b4430f; line-height: 1.3; }
 .vt-rank > span:not(.sf-row) { font-size: 30px; font-weight: 800; color: #6a7cb5; }
 .vt-rank b { display: block; font-size: 72px; font-weight: 900; font-style: italic; background: linear-gradient(90deg, #ff4d7c, #ffad1f, #2463f0); -webkit-background-clip: text; background-clip: text; color: transparent; }
 

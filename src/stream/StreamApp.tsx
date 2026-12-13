@@ -1612,6 +1612,7 @@ export default function StreamApp() {
                 return <SplitFlap text={cjk ? t : t.toUpperCase()} pool={pool} start={1500} cellDelay={130} flipMs={160} steps={[3, 4]} w={w} h={Math.round(w * 1.25)} fz={Math.round(w * (cjk ? 0.78 : 0.95))} />;
               })()}
             </div>
+            <div className="vt-expo">📍 {T.expoTeaser}</div>
             {clip.st !== "off" && clip.st !== "rec" && (
               <button
                 type="button"
