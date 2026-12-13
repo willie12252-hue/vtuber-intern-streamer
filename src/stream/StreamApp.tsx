@@ -1425,7 +1425,7 @@ export default function StreamApp() {
         <div className="vt-foot">
           {X.source} ·{" "}
           <a
-            href="https://github.com/Misakago/langcore-live2d-studio"
+            href="https://github.com/willie12252-hue/vtuber-intern-streamer"
             target="_blank"
             rel="noreferrer"
           >
