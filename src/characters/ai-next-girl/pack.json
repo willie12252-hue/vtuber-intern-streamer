@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "id": "ai-next-girl",
+  "creator": {
+    "name": "千宇整合行銷",
+    "url": "https://uim.com.tw"
+  },
+  "order": 1,
+  "collection": "ai-girls",
+  "accent": "#3FD3E6",
+  "assetBase": "./characters/ai-next-girl",
+  "rig": "rig.json",
+  "avatar": {
+    "candidates": [
+      "avatar.png",
+      "parts/face_base.png"
+    ],
+    "badgeStyle": "portrait"
+  },
+  "render": {
+    "bangsShadow": {
+      "alpha": 0.1,
+      "offsetY": 6
+    }
+  },
+  "license": "千宇整合行銷 原創角色，保留所有權利",
+  "i18n": {
+    "zh-TW": {
+      "name": "NEXT 少女",
+      "studioTitle": "NEXT 少女 Studio",
+      "tagline": "教博實習主播 · 31 件",
+      "featureHint": "會眨眼、轉頭、說話嘴型和頭髮擺動的實習主播",
+      "keywords": "NEXT 少女 教博 實習主播 vtuber"
+    },
+    "zh-CN": {
+      "name": "NEXT 少女",
+      "studioTitle": "NEXT 少女 Studio",
+      "tagline": "教博实习主播 · 31 件",
+      "featureHint": "会眨眼、转头、说话口型和头发摆动的实习主播",
+      "keywords": "NEXT 少女 教博 实习主播 vtuber"
+    },
+    "en": {
+      "name": "NEXT Girl",
+      "studioTitle": "NEXT Girl Studio",
+      "tagline": "Expo Intern Streamer · 31 Parts",
+      "featureHint": "Blinks, turns her head, lip-syncs and her hair sways",
+      "keywords": "NEXT girl expo intern vtuber"
+    },
+    "ja": {
+      "name": "NEXTガール",
+      "studioTitle": "NEXTガール Studio",
+      "tagline": "教育博インターン配信者 · 31 パーツ",
+      "featureHint": "まばたき、首振り、口パク、髪の揺れに対応",
+      "keywords": "NEXT ガール vtuber"
+    },
+    "ko": {
+      "name": "NEXT 걸",
+      "studioTitle": "NEXT 걸 Studio",
+      "tagline": "교육박람회 인턴 스트리머 · 31 파츠",
+      "featureHint": "눈 깜빡임, 고개 돌리기, 립싱크, 머리카락 흔들림 지원",
+      "keywords": "NEXT 걸 vtuber"
+    }
+  }
+}

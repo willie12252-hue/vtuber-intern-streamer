@@ -1,0 +1,697 @@
+{
+  "schema": 2,
+  "modelName": "ai-next-girl-nb3-native-rgba",
+  "version": "0.1.0",
+  "headPivot": [
+    876,
+    509
+  ],
+  "neckPivot": [
+    876,
+    529
+  ],
+  "eyeLCenter": [
+    937,
+    396
+  ],
+  "eyeRCenter": [
+    814,
+    396
+  ],
+  "mouthCenter": [
+    876,
+    477
+  ],
+  "bust": false,
+  "canvasWidth": 1752,
+  "canvasHeight": 2336,
+  "parts": [
+    {
+      "id": "back_hair",
+      "name": "Back Hair",
+      "nameZh": "后发",
+      "group": "hair",
+      "zIndex": 0,
+      "pivot": [
+        876,
+        396
+      ],
+      "meshCols": 16,
+      "meshRows": 14,
+      "src": "./characters/ai-next-girl/parts/back_hair.png",
+      "bounds": {
+        "x": 667,
+        "y": 155,
+        "w": 418,
+        "h": 454
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "body_inner",
+      "name": "Body Inner",
+      "nameZh": "内搭身体",
+      "group": "body",
+      "zIndex": 1,
+      "pivot": [
+        875,
+        1369
+      ],
+      "meshCols": 16,
+      "meshRows": 36,
+      "src": "./characters/ai-next-girl/parts/body_inner.png",
+      "bounds": {
+        "x": 592,
+        "y": 465,
+        "w": 567,
+        "h": 1809
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "neck_shadow",
+      "name": "Neck Shadow",
+      "nameZh": "颈部阴影",
+      "group": "body",
+      "zIndex": 2,
+      "pivot": [
+        876,
+        529
+      ],
+      "meshCols": 6,
+      "meshRows": 4,
+      "src": "./characters/ai-next-girl/parts/neck_shadow.png",
+      "bounds": {
+        "x": 803,
+        "y": 481,
+        "w": 146,
+        "h": 94
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "body_inner"
+    },
+    {
+      "id": "arm_R",
+      "name": "Arm R",
+      "nameZh": "右臂",
+      "group": "body",
+      "zIndex": 3,
+      "pivot": [
+        599,
+        622
+      ],
+      "meshCols": 10,
+      "meshRows": 14,
+      "src": "./characters/ai-next-girl/parts/arm_R.png",
+      "bounds": {
+        "x": 429,
+        "y": 583,
+        "w": 341,
+        "h": 745
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "arm_L",
+      "name": "Arm L",
+      "nameZh": "左臂",
+      "group": "body",
+      "zIndex": 4,
+      "pivot": [
+        1152,
+        622
+      ],
+      "meshCols": 10,
+      "meshRows": 14,
+      "src": "./characters/ai-next-girl/parts/arm_L.png",
+      "bounds": {
+        "x": 982,
+        "y": 583,
+        "w": 341,
+        "h": 745
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "face_base",
+      "name": "Face Base",
+      "nameZh": "脸部底图",
+      "group": "head",
+      "zIndex": 5,
+      "pivot": [
+        876,
+        509
+      ],
+      "meshCols": 14,
+      "meshRows": 14,
+      "src": "./characters/ai-next-girl/parts/face_base.png",
+      "bounds": {
+        "x": 739,
+        "y": 180,
+        "w": 274,
+        "h": 350
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "nose",
+      "name": "Nose",
+      "nameZh": "鼻子",
+      "group": "face",
+      "zIndex": 6,
+      "pivot": [
+        873,
+        435.5
+      ],
+      "meshCols": 2,
+      "meshRows": 2,
+      "src": "./characters/ai-next-girl/parts/nose.png",
+      "bounds": {
+        "x": 866,
+        "y": 425,
+        "w": 15,
+        "h": 22
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_R_sclera",
+      "name": "Eye R Sclera",
+      "nameZh": "右眼白",
+      "group": "face",
+      "zIndex": 7,
+      "pivot": [
+        814,
+        396
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./characters/ai-next-girl/parts/eye_R_sclera.png",
+      "bounds": {
+        "x": 784,
+        "y": 373,
+        "w": 61,
+        "h": 47
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_R_iris",
+      "name": "Eye R Iris",
+      "nameZh": "右虹膜",
+      "group": "face",
+      "zIndex": 8,
+      "pivot": [
+        814,
+        396
+      ],
+      "meshCols": 6,
+      "meshRows": 6,
+      "src": "./characters/ai-next-girl/parts/eye_R_iris.png",
+      "bounds": {
+        "x": 797,
+        "y": 373,
+        "w": 42,
+        "h": 47
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "eye_R_sclera"
+    },
+    {
+      "id": "eye_R_highlight_main",
+      "name": "Eye R Highlight Main",
+      "nameZh": "右高光",
+      "group": "face",
+      "zIndex": 9,
+      "pivot": [
+        814,
+        396
+      ],
+      "meshCols": 4,
+      "meshRows": 4,
+      "src": "./characters/ai-next-girl/parts/eye_R_highlight_main.png",
+      "bounds": {
+        "x": 800,
+        "y": 379,
+        "w": 38,
+        "h": 31
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "eye_R_sclera"
+    },
+    {
+      "id": "eye_R_lashes_lower",
+      "name": "Eye R Lashes Lower",
+      "nameZh": "右下睫毛",
+      "group": "face",
+      "zIndex": 10,
+      "pivot": [
+        814,
+        396
+      ],
+      "meshCols": 6,
+      "meshRows": 2,
+      "src": "./characters/ai-next-girl/parts/eye_R_lashes_lower.png",
+      "bounds": {
+        "x": 778,
+        "y": 393,
+        "w": 55,
+        "h": 28
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_R_lashes_upper",
+      "name": "Eye R Lashes Upper",
+      "nameZh": "右上睫毛",
+      "group": "face",
+      "zIndex": 11,
+      "pivot": [
+        814,
+        396
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./characters/ai-next-girl/parts/eye_R_lashes_upper.png",
+      "bounds": {
+        "x": 768,
+        "y": 360,
+        "w": 80,
+        "h": 50
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_R_closed",
+      "name": "Eye R Closed",
+      "nameZh": "右闭眼",
+      "group": "face",
+      "zIndex": 12,
+      "pivot": [
+        814,
+        396
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./characters/ai-next-girl/parts/eye_R_closed.png",
+      "bounds": {
+        "x": 769,
+        "y": 386,
+        "w": 79,
+        "h": 21
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_L_sclera",
+      "name": "Eye L Sclera",
+      "nameZh": "左眼白",
+      "group": "face",
+      "zIndex": 13,
+      "pivot": [
+        937,
+        396
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./characters/ai-next-girl/parts/eye_L_sclera.png",
+      "bounds": {
+        "x": 907,
+        "y": 373,
+        "w": 61,
+        "h": 47
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_L_iris",
+      "name": "Eye L Iris",
+      "nameZh": "左虹膜",
+      "group": "face",
+      "zIndex": 14,
+      "pivot": [
+        937,
+        396
+      ],
+      "meshCols": 6,
+      "meshRows": 6,
+      "src": "./characters/ai-next-girl/parts/eye_L_iris.png",
+      "bounds": {
+        "x": 913,
+        "y": 373,
+        "w": 43,
+        "h": 47
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "eye_L_sclera"
+    },
+    {
+      "id": "eye_L_highlight_main",
+      "name": "Eye L Highlight Main",
+      "nameZh": "左高光",
+      "group": "face",
+      "zIndex": 15,
+      "pivot": [
+        937,
+        396
+      ],
+      "meshCols": 4,
+      "meshRows": 4,
+      "src": "./characters/ai-next-girl/parts/eye_L_highlight_main.png",
+      "bounds": {
+        "x": 917,
+        "y": 379,
+        "w": 36,
+        "h": 32
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "eye_L_sclera"
+    },
+    {
+      "id": "eye_L_lashes_lower",
+      "name": "Eye L Lashes Lower",
+      "nameZh": "左下睫毛",
+      "group": "face",
+      "zIndex": 16,
+      "pivot": [
+        937,
+        396
+      ],
+      "meshCols": 6,
+      "meshRows": 2,
+      "src": "./characters/ai-next-girl/parts/eye_L_lashes_lower.png",
+      "bounds": {
+        "x": 919,
+        "y": 392,
+        "w": 55,
+        "h": 29
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_L_lashes_upper",
+      "name": "Eye L Lashes Upper",
+      "nameZh": "左上睫毛",
+      "group": "face",
+      "zIndex": 17,
+      "pivot": [
+        937,
+        396
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./characters/ai-next-girl/parts/eye_L_lashes_upper.png",
+      "bounds": {
+        "x": 904,
+        "y": 360,
+        "w": 78,
+        "h": 50
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_L_closed",
+      "name": "Eye L Closed",
+      "nameZh": "左闭眼",
+      "group": "face",
+      "zIndex": 18,
+      "pivot": [
+        937,
+        396
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./characters/ai-next-girl/parts/eye_L_closed.png",
+      "bounds": {
+        "x": 903,
+        "y": 386,
+        "w": 79,
+        "h": 20
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "mouth_cavity",
+      "name": "Mouth Cavity",
+      "nameZh": "口腔",
+      "group": "face",
+      "zIndex": 19,
+      "pivot": [
+        876,
+        477
+      ],
+      "meshCols": 8,
+      "meshRows": 6,
+      "src": "./characters/ai-next-girl/parts/mouth_cavity.png",
+      "bounds": {
+        "x": 847,
+        "y": 458,
+        "w": 59,
+        "h": 42
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "mouth_tongue",
+      "name": "Mouth Tongue",
+      "nameZh": "舌头",
+      "group": "face",
+      "zIndex": 20,
+      "pivot": [
+        876,
+        477
+      ],
+      "meshCols": 6,
+      "meshRows": 4,
+      "src": "./characters/ai-next-girl/parts/mouth_tongue.png",
+      "bounds": {
+        "x": 849,
+        "y": 461,
+        "w": 55,
+        "h": 29
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "mouth_cavity"
+    },
+    {
+      "id": "mouth_teeth",
+      "name": "Mouth Teeth",
+      "nameZh": "牙齿",
+      "group": "face",
+      "zIndex": 21,
+      "pivot": [
+        876,
+        477
+      ],
+      "meshCols": 6,
+      "meshRows": 2,
+      "src": "./characters/ai-next-girl/parts/mouth_teeth.png",
+      "bounds": {
+        "x": 848,
+        "y": 459,
+        "w": 56,
+        "h": 14
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "mouth_cavity"
+    },
+    {
+      "id": "mouth_lip_open",
+      "name": "Mouth Lip Open",
+      "nameZh": "张嘴唇线",
+      "group": "face",
+      "zIndex": 22,
+      "pivot": [
+        876,
+        477
+      ],
+      "meshCols": 8,
+      "meshRows": 6,
+      "src": "./characters/ai-next-girl/parts/mouth_lip_open.png",
+      "bounds": {
+        "x": 847,
+        "y": 458,
+        "w": 59,
+        "h": 42
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "mouth_closed",
+      "name": "Mouth Closed",
+      "nameZh": "闭嘴微笑",
+      "group": "face",
+      "zIndex": 23,
+      "pivot": [
+        876,
+        477
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./characters/ai-next-girl/parts/mouth_closed.png",
+      "bounds": {
+        "x": 850,
+        "y": 468,
+        "w": 53,
+        "h": 19
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "brow_R",
+      "name": "Brow R",
+      "nameZh": "右眉",
+      "group": "face",
+      "zIndex": 24,
+      "pivot": [
+        810,
+        344.5
+      ],
+      "meshCols": 8,
+      "meshRows": 2,
+      "src": "./characters/ai-next-girl/parts/brow_R.png",
+      "bounds": {
+        "x": 773,
+        "y": 336,
+        "w": 75,
+        "h": 18
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "brow_L",
+      "name": "Brow L",
+      "nameZh": "左眉",
+      "group": "face",
+      "zIndex": 25,
+      "pivot": [
+        939.5,
+        344
+      ],
+      "meshCols": 8,
+      "meshRows": 2,
+      "src": "./characters/ai-next-girl/parts/brow_L.png",
+      "bounds": {
+        "x": 902,
+        "y": 336,
+        "w": 76,
+        "h": 17
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "hair_side_R",
+      "name": "Hair Side R",
+      "nameZh": "右侧发",
+      "group": "hair",
+      "zIndex": 26,
+      "pivot": [
+        806,
+        189
+      ],
+      "meshCols": 10,
+      "meshRows": 14,
+      "src": "./characters/ai-next-girl/parts/hair_side_R.png",
+      "bounds": {
+        "x": 735,
+        "y": 187,
+        "w": 123,
+        "h": 422
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "hair_side_L",
+      "name": "Hair Side L",
+      "nameZh": "左侧发",
+      "group": "hair",
+      "zIndex": 27,
+      "pivot": [
+        944,
+        187
+      ],
+      "meshCols": 10,
+      "meshRows": 14,
+      "src": "./characters/ai-next-girl/parts/hair_side_L.png",
+      "bounds": {
+        "x": 878,
+        "y": 185,
+        "w": 138,
+        "h": 423
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "hair_bangs",
+      "name": "Hair Bangs",
+      "nameZh": "刘海",
+      "group": "hair",
+      "zIndex": 28,
+      "pivot": [
+        876,
+        153.4
+      ],
+      "meshCols": 14,
+      "meshRows": 12,
+      "src": "./characters/ai-next-girl/parts/hair_bangs.png",
+      "bounds": {
+        "x": 741,
+        "y": 98,
+        "w": 271,
+        "h": 361
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "headdress_main",
+      "name": "Headdress Main",
+      "nameZh": "耳机头饰",
+      "group": "accessory",
+      "zIndex": 29,
+      "pivot": [
+        881.5,
+        314.5
+      ],
+      "meshCols": 8,
+      "meshRows": 8,
+      "src": "./characters/ai-next-girl/parts/headdress_main.png",
+      "bounds": {
+        "x": 706,
+        "y": 167,
+        "w": 352,
+        "h": 294
+      },
+      "visible": true,
+      "opacity": 1
+    }
+  ]
+}
